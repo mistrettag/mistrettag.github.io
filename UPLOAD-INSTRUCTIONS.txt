@@ -1,0 +1,19 @@
+MISTRETTAG — GitHub Pages Upload Instructions
+
+Upload every file and folder from this ZIP directly to the root of:
+mistrettag.github.io
+
+The repository root should show:
+- index.html
+- styles.css
+- script.js
+- 404.html
+- sitemap.xml
+- robots.txt
+- .nojekyll
+- assets/
+
+Important:
+- index.html must be directly visible in the repository root.
+- Do not upload the containing folder as one nested folder.
+- Keep assets/favicon.svg inside the assets folder.
